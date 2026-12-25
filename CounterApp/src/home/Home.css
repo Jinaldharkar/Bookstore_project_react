@@ -1,0 +1,62 @@
+*
+{
+    /* background-color: ;   */
+    font-family: cursive;
+}
+.card
+{
+    width:60%;
+    height: 500px;
+    background-color: yellow;
+    margin: auto;
+    margin-top: 5%;
+
+}
+
+.card h1
+{
+    text-align: center;
+    font-size: 50px;
+    background-color: yellow;
+}
+.card .counter
+{
+    font-size: 80px;
+}
+
+.btn
+{
+    width: 100%;
+    height: auto;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: space-evenly;
+}
+.btn .decrese
+{
+    padding: 20px 30px;
+    color: black;
+    background-color: goldenrod;
+    border-radius: 10px;
+     border: 4px solid black;
+    font-weight: bolder;
+}
+
+.btn .reset
+{
+    padding: 20px 30px;
+    color: black;
+    background-color: red;
+    border: 4px solid black;
+    border-radius: 15px;
+    font-weight: bolder;
+}
+.btn .increase
+{
+    padding: 20px 30px;
+    color: black;
+    background-color: green;
+     border: 4px solid black;
+    border-radius: 15px;
+    font-weight: bolder;
+}
